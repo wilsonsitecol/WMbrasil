@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="login-box">
+
+  <h2>Iniciar sesión</h2>
+
+  <form id="loginForm">
+    <input type="email" placeholder="Correo" required>
+    <input type="password" placeholder="Contraseña" required>
+    <button>Entrar</button>
+  </form>
+
+  <p><a href="#" onclick="mostrarRegistro()">Crear cuenta</a></p>
+  <p><a href="#" onclick="recuperar()">¿Olvidaste tu contraseña?</a></p>
+
+  <!-- REGISTRO -->
+  <form id="registroForm" style="display:none;">
+    <input type="email" placeholder="Correo" required>
+    <input type="password" placeholder="Contraseña" required>
+    <button>Registrar</button>
+  </form>
+
+</section>
+
+<script>
+function mostrarRegistro() {
+  document.getElementById('registroForm').style.display = 'block';
+}
+
+function recuperar() {
+  alert('Se enviará un correo para recuperar la contraseña.');
+}
+
+document.getElementById('loginForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Login realizado!');
+});
+
+document.getElementById('registroForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert('Cuenta creada!');
+});
+</script>
+
+</body>
+</html>
